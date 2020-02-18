@@ -20,7 +20,6 @@
 * **WebSockets**
 * **Loggin** (Логирование)
 * **Unit тестирование**
-* **Интеграционное тестирования** 
 * **WebRTC**
 * **Nginx**
 * **JQuery**
@@ -37,7 +36,10 @@
 
 Подробная информация работы алгоритма программы описана в разделе [WebRTC](https://github.com/AlexeyDer/noSkype/wiki/Sprint%232.WebRTC)
 
+***
+
 ### Интерфейс приложения
+
 Был создан с помощью средств браузерной frontend разработки (HTML, CSS, JavaScript)
 * Фреймворк: **Bootstrap**
 * Взаимодействие frontend с сервером: **Thymeleaf**
