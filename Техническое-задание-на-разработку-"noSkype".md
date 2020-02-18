@@ -11,25 +11,22 @@
 Платформа работы приложения: Браузер
 
 Проект должен содержать следующие критерии:
-
-* Spring Boot
-* Spring Security
-* Spring MVC
-* Spring Data
-* Bootstrap
-* Thymeleaf
-* lombok
+* Настрока проекта: **Spring Boot**
+* Аутентификации и авторизации: Spring Security
+* Разпределение запросов: Spring MVC
+* Взаимосвзяь с базой данных: Spring Data
+* Внешнее оформление: Bootstrap
+* Движок шаблонов: Thymeleaf
 * Все классы должны быть описаны с помощью Java DOC
-* MySQL
-* Loggin (Логирование)
+* СУБД: MySQL
 * Проект должен проходить проверку CI (с помощью Travis CI / GitLab)
+* Проект должен включать Dockerfile
+* WebSockets
+* Loggin (Логирование)
 * Unit тестирование
 * Интеграционное тестирования 
-* Проект должен включать Dockerfile
 * WebRTC
-* WebSockets
 * Nginx
-
 
 ***
 ### 4. Логика работы
