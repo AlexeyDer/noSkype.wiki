@@ -110,6 +110,10 @@
 
 ![](https://sun4-15.userapi.com/61YnLjZj03uakC-qEF0qwr_CfI_TwWrWDO1L0Q/Uhs1bRlko2o.jpg)
 
+# Входные данные
+
+# Выходные данные
+
 
 
 
