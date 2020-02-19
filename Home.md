@@ -105,6 +105,11 @@
 
 ![](https://sun4-16.userapi.com/IfQFQpfyurKAhiWLm6jBtDJ-xeJNOQZiADXz4A/84rRKmbIdUY.jpg)
 
+### Возможные ошибки:
+* Если попытаться перейти на редактирование пользователя, которого не существует, то будет выведена **ошибка 404**
+
+![](https://sun4-15.userapi.com/61YnLjZj03uakC-qEF0qwr_CfI_TwWrWDO1L0Q/Uhs1bRlko2o.jpg)
+
 
 
 
