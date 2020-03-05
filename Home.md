@@ -123,6 +123,6 @@
 # Дополнительные разделы
 * В разделе [Database](https://github.com/AlexeyDer/noSkype/wiki/Sprint%231.DataBases),
 можно увидеть уже переделанный этап разработки бд, в котором описанна подробная работа взаимодействия нашей бд и Spring MVC принципов нашей программы.
-* В разделе [Docker](https://github.com/AlexeyDer/noSkype/wiki/Sprint%233.Docker) Узнать про работу докера.
+* В разделе [Docker](https://github.com/AlexeyDer/noSkype/wiki/Sprint%233.Docker) можно узнать про работу докера.
 
 
