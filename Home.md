@@ -14,7 +14,7 @@
 * Внешнее оформление: **Bootstrap 4**
 * Движок шаблонов: **Thymeleaf**
 * Все классы должны быть описаны с помощью **Java DOC**
-* СУБД: MySQL
+* СУБД: **MySQL**
 * Continuous integration: **Travis CI**
 * Проект должен включать **Dockerfile**
 * **WebSockets**
